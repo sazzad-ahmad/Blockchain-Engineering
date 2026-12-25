@@ -8,11 +8,13 @@ for(let i = 0; i<transaction.length; i++){
 }
 
 for(let i=1; i<=30; i++){
-    if(i%3==0 && i%5==0){
+    if(i%3===0 && i%5===0){
         console.log("WebChain", i);
-    }else if(i%3==0){
+    }else if(i%3===0){
         console.log("Web", i);
-    }else if(i%5==0){
+    }else if(i%5===0){
         console.log("Chain", i);
+    }else{
+        console.log(i);
     }
 }
